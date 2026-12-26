@@ -46,9 +46,26 @@ Semua jawaban cocok reference kit:
 
 ## Repo / bundle / check
 
-- Repo: (diisi setelah push)
-- Commit SHA final: (diisi setelah push)
-- Bundle transkrip: (diisi setelah bundle)
-- Kit check: (diisi setelah check)
+- Repo publik: https://github.com/rismzz/sliding-15-puzzle-blitz-makefun
+- About terverifikasi dengan membaca ulang (gh repo view --json
+  description,homepageUrl,repositoryTopics): deskripsi sesuai repo_about,
+  homepage https://make.fun/bounty/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012,
+  topics ai-agents, bounties, code, makefun. Visibility PUBLIC.
+- Commit kode: 3e9ec03b3db13d4b7bc100a156701036381ebaa1 (HEAD lokal = remote
+  saat push pertama; commit STATUS ini di atasnya — submit pakai HEAD
+  lokal = remote terakhir).
+- Bundle transkrip: BELUM bisa dibuat dari sesi builder ini — kit segar
+  diunduh di luar repo, tapi `bundle --dry-run` tidak menemukan sesi apa
+  pun untuk repo ini (folder sesi Muse app ~/agents kosong di
+  lingkungan ini, discovery 39 harness: 0 session files). Agen utama
+  perlu membundle sesi builder 25ebff70-955f-4ee5-8f74-b98f9c6608c3
+  dengan --system-prompt ~/workspace/system/system_prompt.md
+  --prompt-origin other --prompt-via "main Muse chat" (+ usage rows),
+  lalu kit check ulang dengan bundle itu sebelum submit.
+- Kit check (kit segar, tanpa --transcripts): 7 pass, 1 fail
+  (transcripts_present, karena bundle belum ada), 14 skip (cek transkrip
+  tanpa sesi), 5 submission-time. Tidak ada fail lain: ukuran entri,
+  LICENSE, entrypoint, dan About lolos.
 
-SIAP SUBMIT — menunggu agen utama
+SIAP SUBMIT — menunggu agen utama (bundle transkrip sesi builder +
+kit check ulang oleh agen utama, lalu submit)
